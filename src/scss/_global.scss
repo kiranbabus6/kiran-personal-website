@@ -5,3 +5,26 @@ body,
 html {
     height: 100%;
 }
+
+// Responsive typography
+@include media-breakpoint-down(md) {
+    h1.display-5 {
+        font-size: 1.8rem;
+    }
+    .fs-3 {
+        font-size: 1.1rem !important;
+    }
+}
+
+// Ensure images never overflow on mobile
+img {
+    max-width: 100%;
+}
+
+// Better touch targets for buttons on mobile
+@include media-breakpoint-down(sm) {
+    .btn-lg {
+        padding: 0.75rem 1.5rem;
+        font-size: 1rem;
+    }
+}

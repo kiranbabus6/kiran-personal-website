@@ -23,7 +23,7 @@ html(lang='en')
             include includes/navbar.pug
 
             // Page Content
-            .container.px-5.my-5
+            .container.px-3.px-md-5.my-5
                 .text-center.mb-5
                     h1.display-5.fw-bolder.mb-0
                         span.text-gradient.d-inline Resume
@@ -33,126 +33,165 @@ html(lang='en')
 
                         // Experience Section
                         section
-                            .d-flex.align-items-center.justify-content-between.mb-4
+                            .d-flex.flex-column.flex-sm-row.align-items-sm-center.justify-content-between.mb-4.gap-3
                                 h2.text-primary.fw-bolder.mb-0 Experience
                                 // Download resume button
-                                // Note: Set the link href target to a PDF file within your project
-                                a.btn.btn-primary.px-4.py-3(href='#!')
+                                a.btn.btn-primary.px-3.py-2.px-md-4.py-md-3(href='assets/Resume_01112026.pdf', download='Resume_01112026.pdf')
                                     .d-inline-block.bi.bi-download.me-2
                                     | Download Resume
 
                             // Experience Card 1
                             .card.shadow.border-0.rounded-4.mb-5
-                                .card-body.p-5
+                                .card-body.p-3.p-md-5
                                     .row.align-items-center.gx-5
                                         .col.text-center.text-lg-start.mb-4.mb-lg-0
                                             .bg-light.p-4.rounded-4
-                                                .text-primary.fw-bolder.mb-2 2019 - Present
-                                                .small.fw-bolder Web Developer
-                                                .small.text-muted Stark Industries
-                                                .small.text-muted Los Angeles, CA
+                                                .text-primary.fw-bolder.mb-2 2022 - Present
+                                                .small.fw-bolder Executive Director
+                                                .small.text-muted JP Morgan Chase
+                                                .small.text-muted Newark DE, USA
                                         .col-lg-8
-                                            div Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus laudantium, voluptatem quis repellendus eaque sit animi illo ipsam amet officiis corporis sed aliquam non voluptate corrupti excepturi maxime porro fuga.
+                                            div Own and lead the transaction and payments API platform that powers JPMC’s mobile and digital banking experience for credit and debit card customers.
 
                             // Experience Card 2
                             .card.shadow.border-0.rounded-4.mb-5
-                                .card-body.p-5
+                                .card-body.p-3.p-md-5
                                     .row.align-items-center.gx-5
                                         .col.text-center.text-lg-start.mb-4.mb-lg-0
                                             .bg-light.p-4.rounded-4
-                                                .text-primary.fw-bolder.mb-2 2017 - 2019
-                                                .small.fw-bolder SEM Specialist
-                                                .small.text-muted Wayne Enterprises
-                                                .small.text-muted Gotham City, NY
+                                                .text-primary.fw-bolder.mb-2 2009 - 2022
+                                                .small.fw-bolder Vice President
+                                                .small.text-muted Bank of America
+                                                .small.text-muted Newark DE, USA
                                         .col-lg-8
-                                            div Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus laudantium, voluptatem quis repellendus eaque sit animi illo ipsam amet officiis corporis sed aliquam non voluptate corrupti excepturi maxime porro fuga.
+                                            div Owned the fraud detection platform for all digital payments across Bank of America. I managed Fraud detection of payments from multiple online channels like P2P, Zelle, Wire, ACH, RTP, Bill Payments, Me2Me etc.
 
                         // Education Section
                         section
                             h2.text-secondary.fw-bolder.mb-4 Education
                             
-                            // Education Card 1
-                            .card.shadow.border-0.rounded-4.mb-5
-                                .card-body.p-5
-                                     .row.align-items-center.gx-5
-                                        .col.text-center.text-lg-start.mb-4.mb-lg-0
-                                            .bg-light.p-4.rounded-4
-                                                .text-secondary.fw-bolder.mb-2 2015 - 2017
-                                                .mb-2
-                                                    .small.fw-bolder Barnett College
-                                                    .small.text-muted Fairfield, NY
-                                                .fst-italic
-                                                    .small.text-muted Master's
-                                                    .small.text-muted Web Development
-                                        .col-lg-8
-                                            div Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus laudantium, voluptatem quis repellendus eaque sit animi illo ipsam amet officiis corporis sed aliquam non voluptate corrupti excepturi maxime porro fuga.
+                            //- Education Card 1
+                            //- .card.shadow.border-0.rounded-4.mb-5
+                            //-     .card-body.p-3.p-md-5
+                            //-          .row.align-items-center.gx-5
+                            //-             .col.text-center.text-lg-start.mb-4.mb-lg-0
+                            //-                 .bg-light.p-4.rounded-4
+                            //-                     .text-secondary.fw-bolder.mb-2 2019 - 2022
+                            //-                     .mb-2
+                            //-                         .small.fw-bolder Georgia Tech
+                            //-                         .small.text-muted Atlanta, Georgia
+                            //-                     .fst-italic
+                            //-                         .small.text-muted Master's
+                            //-                         .small.text-muted Computer Science
+                            //-             .col-lg-8
+                            //-                 div Masters in Computer Science Engineering specializing in Machine Learning
 
                             // Education Card 2
                             .card.shadow.border-0.rounded-4.mb-5
-                                .card-body.p-5
+                                .card-body.p-3.p-md-5
                                     .row.align-items-center.gx-5
                                         .col.text-center.text-lg-start.mb-4.mb-lg-0
                                             .bg-light.p-4.rounded-4
-                                                .text-secondary.fw-bolder.mb-2 2011 - 2015
+                                                .text-secondary.fw-bolder.mb-2 2001 - 2005
                                                 .mb-2
-                                                    .small.fw-bolder ULA
-                                                    .small.text-muted Los Angeles, CA
+                                                    .small.fw-bolder JNTU
+                                                    .small.text-muted Hyderabad, India
                                                 .fst-italic
-                                                    .small.text-muted Undergraduate
-                                                    .small.text-muted Computer Science
+                                                    .small.text-muted Bachelors in Technology
+                                                    .small.text-muted Computer Science Engineering
                                         .col-lg-8
-                                            div Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus laudantium, voluptatem quis repellendus eaque sit animi illo ipsam amet officiis corporis sed aliquam non voluptate corrupti excepturi maxime porro fuga.
+                                            div Graduated with honors in Computer Science Engineering
 
                         // Divider
                         .pb-5
 
-                        // Skills Section
-                        section
-                            // Skillset Card
+                        // Patents Section
+                        section.mt-5
                             .card.shadow.border-0.rounded-4.mb-5
-                                .card-body.p-5
-                                    // Professional skills list
-                                    .mb-5
-                                        .d-flex.align-items-center.mb-4
-                                            .feature.bg-primary.bg-gradient-primary-to-secondary.text-white.rounded-3.me-3
-                                                i.bi.bi-tools
-                                            h3.fw-bolder.mb-0
-                                                span.text-gradient.d-inline Professional Skills
-                                        .row.row-cols-1.row-cols-md-3.mb-4
-                                            .col.mb-4.mb-md-0
-                                                .d-flex.align-items-center.bg-light.rounded-4.p-3.h-100 SEO/SEM Marketing
-                                            .col.mb-4.mb-md-0
-                                                .d-flex.align-items-center.bg-light.rounded-4.p-3.h-100 Statistical Analysis
-                                            .col
-                                                .d-flex.align-items-center.bg-light.rounded-4.p-3.h-100 Web Development
-                                        .row.row-cols-1.row-cols-md-3
-                                            .col.mb-4.mb-md-0
-                                                .d-flex.align-items-center.bg-light.rounded-4.p-3.h-100 Network Security
-                                            .col.mb-4.mb-md-0
-                                                .d-flex.align-items-center.bg-light.rounded-4.p-3.h-100 Adobe Software Suite
-                                            .col
-                                                .d-flex.align-items-center.bg-light.rounded-4.p-3.h-100 User Interface Design
-                                    // Languages list
-                                    .mb-0
-                                        .d-flex.align-items-center.mb-4
-                                            .feature.bg-primary.bg-gradient-primary-to-secondary.text-white.rounded-3.me-3
-                                                i.bi.bi-code-slash
-                                            h3.fw-bolder.mb-0
-                                                span.text-gradient.d-inline Languages
-                                        .row.row-cols-1.row-cols-md-3.mb-4
-                                            .col.mb-4.mb-md-0
-                                                .d-flex.align-items-center.bg-light.rounded-4.p-3.h-100 HTML
-                                            .col.mb-4.mb-md-0
-                                                .d-flex.align-items-center.bg-light.rounded-4.p-3.h-100 CSS
-                                            .col
-                                                .d-flex.align-items-center.bg-light.rounded-4.p-3.h-100 JavaScript
-                                        .row.row-cols-1.row-cols-md-3
-                                            .col.mb-4.mb-md-0
-                                                .d-flex.align-items-center.bg-light.rounded-4.p-3.h-100 Python
-                                            .col.mb-4.mb-md-0
-                                                .d-flex.align-items-center.bg-light.rounded-4.p-3.h-100 Ruby
-                                            .col
-                                                .d-flex.align-items-center.bg-light.rounded-4.p-3.h-100 Node.js
+                                .card-body.p-3.p-md-5
+                                    .d-flex.align-items-center.mb-4
+                                        .feature.bg-primary.bg-gradient-primary-to-secondary.text-white.rounded-3.me-3
+                                            i.bi.bi-award
+                                        h3.fw-bolder.mb-0
+                                            span.text-gradient.d-inline Patents
+                                    .list-group.list-group-flush
+                                        a.list-group-item.list-group-item-action.rounded-4.mb-2(href='https://patents.google.com/patent/US12536200B2/en?q=(Kiran+Sekharamahanthi)&oq=Kiran+Sekharamahanthi', target='_blank', rel='noopener noreferrer')
+                                            .d-flex.align-items-center.gap-3
+                                                i.bi.bi-box-arrow-up-right.text-primary
+                                                div
+                                                    div System for optimized transmission log storage and retrieval
+                                                    .small.text-muted US Patent ID: US12536200B2
+
+                        // Professional Journals Section
+                        section.mt-5
+                            .card.shadow.border-0.rounded-4.mb-5
+                                .card-body.p-3.p-md-5
+                                    .d-flex.align-items-center.mb-4
+                                        .feature.bg-primary.bg-gradient-primary-to-secondary.text-white.rounded-3.me-3
+                                            i.bi.bi-journal-text
+                                        h3.fw-bolder.mb-0
+                                            span.text-gradient.d-inline Professional Journals Authored
+                                    .list-group.list-group-flush
+                                        a.list-group-item.list-group-item-action.rounded-4.mb-2(href='https://www.propulsiontechjournal.com/index.php/journal/article/view/4756', target='_blank', rel='noopener noreferrer')
+                                            .d-flex.align-items-center.gap-3
+                                                i.bi.bi-box-arrow-up-right.text-primary
+                                                div
+                                                    div Enhanced Fraud Detection Through Customer-Specific Rules in Model Activation
+
+                        // Professional Skills Section
+                        section
+                            .card.shadow.border-0.rounded-4.mb-5
+                                .card-body.p-3.p-md-5
+                                    .d-flex.align-items-center.mb-4
+                                        .feature.bg-primary.bg-gradient-primary-to-secondary.text-white.rounded-3.me-3
+                                            i.bi.bi-tools
+                                        h3.fw-bolder.mb-0
+                                            span.text-gradient.d-inline Professional Skills
+                                    .row.row-cols-1.row-cols-md-3.mb-4
+                                        .col.mb-4.mb-md-0
+                                            .d-flex.align-items-center.bg-light.rounded-4.p-3.h-100 System Design
+                                        .col.mb-4.mb-md-0
+                                            .d-flex.align-items-center.bg-light.rounded-4.p-3.h-100 Fraud Detection
+                                        .col
+                                            .d-flex.align-items-center.bg-light.rounded-4.p-3.h-100 Programming and development
+                                    .row.row-cols-1.row-cols-md-3.mb-4
+                                        .col.mb-4.mb-md-0
+                                            .d-flex.align-items-center.bg-light.rounded-4.p-3.h-100 Cloud Adoption
+                                        .col.mb-4.mb-md-0
+                                            .d-flex.align-items-center.bg-light.rounded-4.p-3.h-100 Systems Engineering
+                                        .col
+                                            .d-flex.align-items-center.bg-light.rounded-4.p-3.h-100 High Availability
+                                    .row.row-cols-1.row-cols-md-3
+                                        .col.mb-4.mb-md-0
+                                            .d-flex.align-items-center.bg-light.rounded-4.p-3.h-100 Modernization
+                                        .col.mb-4.mb-md-0
+                                            .d-flex.align-items-center.bg-light.rounded-4.p-3.h-100 Rapid API development
+                                        .col
+                                            .d-flex.align-items-center.bg-light.rounded-4.p-3.h-100 Scalability
+
+                        // Languages Section
+                        section
+                            .card.shadow.border-0.rounded-4.mb-5
+                                .card-body.p-3.p-md-5
+                                    .d-flex.align-items-center.mb-4
+                                        .feature.bg-primary.bg-gradient-primary-to-secondary.text-white.rounded-3.me-3
+                                            i.bi.bi-code-slash
+                                        h3.fw-bolder.mb-0
+                                            span.text-gradient.d-inline Languages
+                                    .row.row-cols-1.row-cols-md-3.mb-4
+                                        .col.mb-4.mb-md-0
+                                            .d-flex.align-items-center.bg-light.rounded-4.p-3.h-100 Java
+                                        .col.mb-4.mb-md-0
+                                            .d-flex.align-items-center.bg-light.rounded-4.p-3.h-100 Spring Boot
+                                        .col
+                                            .d-flex.align-items-center.bg-light.rounded-4.p-3.h-100 Cassandra
+                                    .row.row-cols-1.row-cols-md-3
+                                        .col.mb-4.mb-md-0
+                                            .d-flex.align-items-center.bg-light.rounded-4.p-3.h-100 Python
+                                        .col.mb-4.mb-md-0
+                                            .d-flex.align-items-center.bg-light.rounded-4.p-3.h-100 Spark
+                                        .col
+                                            .d-flex.align-items-center.bg-light.rounded-4.p-3.h-100 AWS
 
         // Footer
         include includes/footer.pug

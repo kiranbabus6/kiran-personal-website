@@ -1,6 +1,6 @@
 {
-    "title": "Personal",
-    "name": "startbootstrap-personal",
+    "title": "Kiran-personal-website",
+    "name": "kiran-personal-website",
     "version": "1.0.1",
     "scripts": {
         "build": "npm run clean && npm run build:pug && npm run build:scss && npm run build:scripts && npm run build:assets",

@@ -1,7 +1,7 @@
 @charset "UTF-8";
 /*!
 * Start Bootstrap - Personal v1.0.1 (https://startbootstrap.com/template-overviews/personal)
-* Copyright 2013-2023 Start Bootstrap
+* Copyright 2013-2026 Start Bootstrap
 * Licensed under MIT (https://github.com/StartBootstrap/startbootstrap-personal/blob/master/LICENSE)
 */
 /*!
@@ -11554,6 +11554,24 @@ html {
   height: 100%;
 }
 
+@media (max-width: 767.98px) {
+  h1.display-5, .display-5.h1 {
+    font-size: 1.8rem;
+  }
+  .fs-3 {
+    font-size: 1.1rem !important;
+  }
+}
+img {
+  max-width: 100%;
+}
+
+@media (max-width: 575.98px) {
+  .btn-lg, .btn-group-lg > .btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+  }
+}
 .bg-gradient-primary-to-secondary {
   background: #1e30f3;
   background: linear-gradient(135deg, #1e30f3 0%, #e21e80 100%);
