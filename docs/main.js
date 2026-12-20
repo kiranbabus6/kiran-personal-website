@@ -48,12 +48,11 @@
   const rot = document.querySelector(".rot");
   const phrases = [
     "core transaction APIs",
-    "systems that cannot go down",
     "real-time fraud decision engines",
     "cloud platforms built for 10x spikes",
     "high-performing global teams",
   ];
-  if (!reduce) {
+  if (rot && !reduce) {
     let i = 0, j = phrases[0].length, del = true;
     const tick = () => {
       const p = phrases[i];

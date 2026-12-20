@@ -89,8 +89,10 @@ body::before { /* subtle grain grid */
 .eyebrow { display: inline-flex; align-items: center; gap: 10px; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--card-b); background: var(--card); font-size: .88rem; color: var(--muted); margin-bottom: 1.6rem; }
 .pulse-dot { width: 8px; height: 8px; border-radius: 50%; background: #34d399; box-shadow: 0 0 0 0 rgba(52, 211, 153, .7); animation: pulse 2s infinite; }
 @keyframes pulse { 70% { box-shadow: 0 0 0 10px rgba(52,211,153,0); } 100% { box-shadow: 0 0 0 0 rgba(52,211,153,0); } }
-.hero h1 { font-size: clamp(2.6rem, 6.2vw, 5.2rem); font-weight: 700; margin-bottom: 1.2rem; }
-.rotator { font-family: var(--head); font-size: clamp(1.25rem, 2.3vw, 1.7rem); color: var(--muted); margin-bottom: 1.3rem; min-height: 1.5em; }
+.hero h1 { font-size: clamp(2.3rem, 4.8vw, 4.1rem); font-weight: 700; margin-bottom: 1.1rem; line-height: 1.06; }
+.eyebrow b { color: var(--text); font-weight: 600; }
+.rotator { font-family: var(--head); font-size: clamp(1.05rem, 1.7vw, 1.35rem); color: var(--muted); margin-bottom: 1.3rem; min-height: 1.5em; white-space: nowrap; }
+@media (max-width: 560px) { .rotator { white-space: normal; min-height: 3em; } }
 .rot { color: var(--text); }
 .caret { color: var(--cyan); animation: blink 1s steps(1) infinite; margin-left: 2px; }
 @keyframes blink { 50% { opacity: 0; } }
@@ -304,3 +306,14 @@ body::before { /* subtle grain grid */
 @media (max-width: 1000px) { .posts { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 820px) { .stats { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .posts { grid-template-columns: 1fr; } }
+
+/* labeled social pills + profile links */
+.socials a { width: auto; height: 44px; padding: 0 16px 0 13px; gap: 8px; display: inline-flex; align-items: center; font-size: .9rem; font-weight: 500; }
+.profile-links { display: grid; gap: 10px; margin-top: 1.4rem; max-width: 440px; }
+.profile-links a { display: flex; align-items: center; gap: 14px; padding: 12px 16px; border-radius: 14px; border: 1px solid var(--card-b); background: rgba(255,255,255,.04); transition: border-color .25s, transform .25s, background .25s; }
+.profile-links a:hover { border-color: var(--violet); background: rgba(167,139,250,.08); transform: translateX(4px); }
+.profile-links svg { width: 22px; height: 22px; fill: var(--text); flex: none; }
+.profile-links span { display: grid; font-size: .86rem; color: var(--muted); line-height: 1.35; min-width: 0; overflow-wrap: anywhere; }
+.profile-links b { color: var(--text); font-size: .98rem; }
+.profile-links i { margin-left: auto; font-style: normal; color: var(--muted); }
+.profile-links a:hover i { color: var(--violet); }

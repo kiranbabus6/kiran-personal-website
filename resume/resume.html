@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Kiran Babu Sekharamahanthi — Resume</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+<style>
+  @page { size: Letter; margin: 0.4in 0.55in 0.4in; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --ink: #0f172a; --body: #334155; --muted: #64748b; --accent: #4f46e5; --accent2: #0891b2; --line: #e2e8f0; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: "Inter", "Helvetica Neue", Arial, sans-serif; color: var(--body); font-size: 9.6pt; line-height: 1.42; }
+  .page { width: 100%; }
+  h1, h2, .metric b { font-family: "Space Grotesk", "Inter", sans-serif; }
+  a { color: inherit; text-decoration: none; }
+
+  /* header */
+  header { position: relative; padding-bottom: 12px; margin-bottom: 12px; }
+  header::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; border-radius: 2px; background: linear-gradient(90deg, var(--accent2), var(--accent) 55%, #db2777); }
+  h1 { font-size: 17pt; color: var(--ink); letter-spacing: 0.01em; line-height: 1.1; }
+  .tagline { font-family: "Space Grotesk", "Inter", sans-serif; font-size: 19pt; font-weight: 700; line-height: 1.1; color: var(--ink); letter-spacing: -0.015em; margin-top: 6px; }
+  .tagline span { color: var(--accent); }
+  .headline { font-size: 10.4pt; font-weight: 600; color: var(--accent); margin-top: 2px; }
+  .contact { display: flex; flex-wrap: wrap; gap: 3px 0; margin-top: 7px; font-size: 8.8pt; color: var(--muted); }
+  .contact span { padding: 0 8px; border-left: 1px solid #cbd5e1; } .contact span:first-child { padding-left: 0; border-left: 0; }
+  .contact a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 7px; }
+  .lnk { display: inline-flex; align-items: center; gap: 6px; font-size: 8.3pt; color: #1d4ed8; text-decoration: underline; text-underline-offset: 2px; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 3px 8px; }
+  .lnk b { color: #fff; background: var(--accent); border-radius: 4px; padding: 1px 6px; font-size: 7.8pt; text-decoration: none; display: inline-block; }
+
+  /* summary + metrics */
+  .summary { font-size: 9.9pt; color: var(--body); margin-bottom: 10px; }
+  .summary b { color: var(--ink); }
+  .metrics { display: grid; grid-template-columns: repeat(5, 1fr); gap: 7px; margin-bottom: 13px; }
+  .metric { background: #f5f7ff; border: 1px solid #e0e7ff; border-radius: 8px; padding: 7px 9px; }
+  .metric b { display: block; font-size: 15pt; line-height: 1.1; color: var(--accent); }
+  .metric span { font-size: 7.6pt; color: var(--muted); line-height: 1.25; display: block; margin-top: 2px; }
+
+  h2 { break-after: avoid; font-size: 10.5pt; text-transform: uppercase; letter-spacing: 0.12em; color: var(--ink); margin: 12px 0 7px; display: flex; align-items: center; gap: 10px; }
+  h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+
+  /* experience */
+  .job { margin-bottom: 10px; } .job-head, .title, .roles { break-after: avoid; } li { break-inside: avoid; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; }
+  .org { font-size: 11pt; font-weight: 700; color: var(--ink); }
+  .dates { font-size: 8.8pt; font-weight: 600; color: var(--muted); white-space: nowrap; }
+  .title { font-weight: 600; color: var(--accent); font-size: 9.8pt; }
+  .roles { font-size: 8.6pt; color: var(--muted); margin: 1px 0 3px; }
+  .scope { font-style: italic; color: var(--body); margin: 2px 0 3px; }
+  ul { padding-left: 14px; }
+  li { margin: 2.5px 0; }
+  li::marker { color: var(--accent); }
+  li b { color: var(--ink); font-weight: 600; }
+
+  /* two-col bottom */
+  .grid2 { display: grid; grid-template-columns: 1.25fr 1fr; gap: 22px; }
+  .patent { margin: 3px 0 5px; }
+  .patent b { color: var(--ink); font-weight: 600; }
+  .patent .id { color: var(--muted); font-size: 8.4pt; }
+  .tag { font-size: 7pt; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; padding: 1px 5px; border-radius: 4px; margin-right: 4px; vertical-align: 1px; }
+  .g { background: #fef3c7; color: #92400e; }
+  .p { background: #eef2ff; color: #3730a3; }
+  .skills p { margin: 2px 0 5px; }
+  .skills b { color: var(--ink); display: block; font-size: 9pt; }
+  .note { color: var(--muted); font-size: 8.6pt; margin-top: 3px; }
+  .closing { margin-top: 12px; padding: 9px 12px; border-left: 3px solid var(--accent); background: #f8fafc; border-radius: 0 8px 8px 0; font-size: 9.6pt; color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>KIRAN BABU SEKHARAMAHANTHI</h1>
+    <div class="headline">Executive Director, Engineering · Core Transaction APIs · Cloud &amp; Payments Fraud Platforms</div>
+    <div class="tagline">I build banking systems that <span>cannot go down.</span></div>
+    <div class="contact">
+      <span>Wilmington, DE</span>
+      <!--PHONE-->
+      <span><a href="mailto:kiranbabus@gmail.com">kiranbabus@gmail.com</a></span>
+    </div>
+    <div class="links">
+      <a class="lnk" href="https://kiranbabus6.github.io/kiran-personal-website/"><b>Portfolio&nbsp;↗</b> https://kiranbabus6.github.io/kiran-personal-website</a>
+      <a class="lnk" href="https://www.linkedin.com/in/kiran-babu-sekharamahanthi-499b7a17/"><b>LinkedIn&nbsp;↗</b> https://www.linkedin.com/in/kiran-babu-sekharamahanthi-499b7a17</a>
+      <a class="lnk" href="https://github.com/kiranbabus6"><b>GitHub&nbsp;↗</b> https://github.com/kiranbabus6</a>
+    </div>
+  </header>
+
+  <p class="summary">Engineering executive with <b>20+ years in mission-critical banking, payments and fraud technology</b>. At JPMorganChase I set the technical direction for the <b>core transaction APIs behind every Chase digital channel</b>, serving tens of millions of customers and billions of transactions in under 50&nbsp;ms. Grew from a lone developer to leading <b>teams of 100+</b> across several countries, retired legacy platforms for cloud-native architectures, and hold <b>10+ patents filed</b>. A hands-on builder who still writes code and reviews designs line by line.</p>
+
+  <div class="metrics">
+    <div class="metric"><b>20+</b><span>years in mission-critical banking tech</span></div>
+    <div class="metric"><b>100+</b><span>engineers led across 3 countries</span></div>
+    <div class="metric"><b>10+</b><span>patents filed, 2 granted</span></div>
+    <div class="metric"><b>&lt;50ms</b><span>core APIs, zero downtime</span></div>
+    <div class="metric"><b>90%</b><span>mainframe read traffic removed</span></div>
+  </div>
+
+  <h2>Professional Experience</h2>
+
+  <div class="job">
+    <div class="job-head"><span class="org">JPMorganChase</span><span class="dates">Nov 2022 – Present · Wilmington, DE</span></div>
+    <div class="title">Executive Director · Senior Staff Engineer, Core Transaction APIs</div>
+    <div class="roles">Executive Director (Jan 2026 – Present) · Vice President (Nov 2022 – Jan 2026)</div>
+    <div class="scope">Own the firm-critical transaction API platform behind Chase's digital channels for credit card and checking (DDA) customers.</div>
+    <ul>
+      <li>Set technical direction for a <b>Tier-0 platform</b> called on every Chase Mobile login: architecture, performance and resiliency standards, and the engineering quality bar.</li>
+      <li>Own a <b>$10M+ technology portfolio</b> supporting tens of millions of customers and <b>billions of transactions</b>.</li>
+      <li>Re-engineered transaction retrieval from mainframe to <b>Cassandra with CQRS</b>, eliminating <b>90% of mainframe read traffic</b> and cutting response times by <b>more than 50%</b>.</li>
+      <li>Delivered <b>sub-50 ms APIs</b> that return two years of transaction history on demand, with caching that beats industry latency benchmarks.</li>
+      <li>Led the <b>cloud transformation</b>: elastic scaling for traffic spikes, capacity and quota planning for peak events, load shedding to protect core paths, multi-region resiliency, observability and cost discipline.</li>
+      <li>Built <b>auto-healing, zero-downtime</b> systems that sharply reduced outages and production incidents.</li>
+      <li>Invented merchant-enrichment, caching and cloud-resiliency systems, now <b>patented or patent-pending</b>. Merchant enrichment and logos significantly reduced customer confusion and call-center volume.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head"><span class="org">Bank of America</span><span class="dates">Sep 2009 – Nov 2022 · 13 years</span></div>
+    <div class="title">Senior Architect &amp; Vice President, Digital Payments Fraud</div>
+    <div class="roles">Progressed from Analyst → Senior Analyst → AVP → Vice President → Senior Architect</div>
+    <div class="scope">Owned end-to-end fraud detection and servicing platforms wired into the bank's online banking and payments infrastructure.</div>
+    <ul>
+      <li>Led <b>teams of 100+</b> employees, contractors and vendors across the US, India and Israel. Owned a <b>$5M+ multi-year fraud modernization portfolio</b>, retiring legacy systems for modern cloud-based platforms.</li>
+      <li>Built a <b>real-time P2P fraud decision engine</b> that computes <b>600+ features per transaction</b>, runs ML and Actimize models in parallel, and decides within milliseconds.</li>
+      <li>Built the <b>FLASH fraud case management platform</b> from scratch: <b>40M+ transactions a day</b>, 8B+ record tables queried in under a second, used by <b>5,000+ analysts</b> worldwide.</li>
+      <li>Technical owner of the bank's <b>enterprise online fraud platform</b> (Actimize IFM). Led the bank-wide upgrade and built stand-in layers for zero-downtime fraud detection.</li>
+      <li>Merged fraud case management into a single analyst view, speeding up investigations and improving customer experience.</li>
+      <li>Received multiple <b>Technology &amp; Innovation Awards</b>. Represented the bank at U.S. fraud and payments technology conferences.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head"><span class="org">Infosys Technologies</span><span class="dates">Aug 2005 – May 2009</span></div>
+    <div class="title">Programmer Analyst</div>
+    <ul>
+      <li><b>Founded the Actimize Center of Excellence</b> and grew it from 2 to 40+ engineers. Delivered 100+ production fraud and compliance models, including trading-compliance models for Merrill Lynch.</li>
+      <li>Built the Basel data warehouse for ABN AMRO, which won Infosys's <b>best project award</b>.</li>
+    </ul>
+  </div>
+
+  <div class="grid2">
+    <div>
+      <h2>Patents &amp; Publications</h2>
+      <div class="patent"><span class="tag g">Granted</span><b>Optimized transmission log storage and retrieval</b> <span class="id">US 12,536,200 B2</span></div>
+      <div class="patent"><span class="tag g">Granted</span><b>Preventing gray failures in cloud applications</b> <span class="id">US 12,602,289 B1</span></div>
+      <div class="patent"><span class="tag p">Published</span><b>Optimizing account data retrieval</b> (ML-driven pre-caching) <span class="id">US 2026/0368175 A1</span></div>
+      <div class="patent"><span class="tag p">Published</span><b>VM locking for cache writes in multi-cloud</b> <span class="id">US 2026/0147602 A1</span></div>
+      <div class="patent"><span class="tag p">Published</span><b>Unified load controller for bulk data</b> <span class="id">US 2026/0119291 A1</span></div>
+      <div class="patent"><span class="tag p">Journal</span><b>Enhanced Fraud Detection Through Customer-Specific Rules in Model Activation</b> <span class="id">Propulsion Tech Journal</span></div>
+      <p class="note">10+ patents filed in total; additional applications pending publication.</p>
+    </div>
+    <div class="skills">
+      <h2>Core Expertise</h2>
+      <p><b>Leadership</b>Technical direction · Teams of 100+ · Global teams · $10M+ portfolios · Hiring &amp; mentoring</p>
+      <p><b>Architecture &amp; Cloud</b>Distributed systems · Cloud migration · Multi-region resiliency · Event-driven &amp; CQRS · Caching &amp; load shedding · Observability</p>
+      <p><b>Payments, Fraud &amp; AI</b>Real-time fraud ML · Feature engineering · Actimize IFM/AIS · Agentic AI development</p>
+      <p><b>Technology</b>Java · Spring Boot · Python · REST &amp; GraphQL · Kafka · Cassandra · Oracle · SQL Server</p>
+      <h2>Education</h2>
+      <p><b>B.Tech, Computer Science Engineering</b>Jawaharlal Nehru Technological University (JNTU), Hyderabad · Oracle &amp; Informatica certified</p>
+    </div>
+  </div>
+
+  <div class="closing"><b>Not a manager who used to code. A technology builder who leads.</b> I design architectures, write production code, grow engineering teams, and deliver platforms that run at global-bank scale with near-zero tolerance for failure.</div>
+</div>
+</body>
+</html>
